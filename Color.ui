@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>500</width>
+    <height>500</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Редактор изображений</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout">
+    <item>
+     <layout class="QHBoxLayout" name="horizontalLayout">
+      <item>
+       <widget class="QComboBox" name="channelCombo">
+        <item>
+         <property name="text">
+          <string>Все каналы</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Только красный</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Только зеленый</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Только синий</string>
+         </property>
+        </item>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="leftBtn">
+        <property name="text">
+         <string>← Повернуть влево</string>
+         </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="rightBtn">
+        <property name="text">
+         <string>Повернуть вправо →</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+    <item>
+     <widget class="QLabel" name="imageLabel">
+      <property name="text">
+       <string/>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignmentFlag::AlignCenter</set>
+      </property>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+</ui>
